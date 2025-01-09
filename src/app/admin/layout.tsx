@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
-import "./globals.css";
+
 import Header from "@/app/(client)/components/shared-component/Header";
 import Footer from "@/app/(client)/components/shared-component/Footer";
 
