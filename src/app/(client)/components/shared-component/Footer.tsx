@@ -43,7 +43,7 @@ const Footer = (props: Props) => {
               </label>
               <button
                 type="submit"
-                className="absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer peer-focus:rotate-45 transition-all duration-300 peer-focus:scale-110"
+                className="absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer hover:rotate-45 peer-focus:rotate-45 transition-all duration-300 peer-focus:scale-110 "
               >
                 <Send size={20} />
               </button>

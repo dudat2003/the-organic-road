@@ -10,7 +10,7 @@ const roboto = Roboto({
   weight: ["300", "400", "500", "700", "900"],
 });
 export const metadata: Metadata = {
-  title: "Con đường hữu cơ",
+  title: "The Organic Road",
   description: "",
 };
 
@@ -24,11 +24,11 @@ export default function RootLayout({
       <body
         className={`${roboto.className}  transition-all duration-500 ease-in-out antialiased`}
       >
-        <ThemeProvider attribute="class" defaultTheme="light">
-          <Header />
-          {children}
-          <Footer />
-        </ThemeProvider>
+        {/* <ThemeProvider attribute="class" defaultTheme="light"> */}
+        <Header />
+        {children}
+        <Footer />
+        {/* </ThemeProvider> */}
       </body>
     </html>
   );

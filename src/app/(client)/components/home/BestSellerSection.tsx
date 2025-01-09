@@ -33,9 +33,9 @@ const BestSellerSection = (props: Props) => {
   const products = [
     {
       id: 1,
-      name: "Hand soap",
+      name: "Hand soap 1",
       price: "$29.99",
-      rating: 5,
+      rating: 4,
       image: best_seller_1,
     },
     {
@@ -178,8 +178,8 @@ const BestSellerSection = (props: Props) => {
                   </CarouselItem>
                 ))}
               </CarouselContent>
-              <CarouselPrevious className="hidden md:flex border-2 border-[#9cee69]    " />
-              <CarouselNext className="hidden md:flex   border-2  border-[#9cee69]     " />
+              <CarouselPrevious className="  border-2 border-[#9cee69]  hover:bg-[#9cee69]   " />
+              <CarouselNext className="    border-2  border-[#9cee69]    hover:bg-[#9cee69] " />
             </Carousel>
           </div>
         </div>
