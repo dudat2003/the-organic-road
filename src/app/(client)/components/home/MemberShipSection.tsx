@@ -64,11 +64,11 @@ const MembershipSection = (props: Props) => {
                 </div>
               ))}
             </div>
-            <div className="w-full h-1/5 left-0 bottom-0 absolute bg-gradient-to-t from-[#b5c3a8] to-transparent" />
+            {/* <div className="w-full hidden blur-md md:flex h-1/5 left-0 bottom-0 absolute bg-gradient-to-t from-[#b5c3a8] to-transparent" /> */}
           </ScrollArea>
           {/* Right content */}
           <div className="flex flex-col justify-center gap-6 ">
-            <span className="text-[#9cee69] text-xl font-medium">
+            <span className="text-[#2f823e] text-2xl font-medium drop-shadow">
               Organic products store
             </span>
             <h1 className="text-[#393d3a] text-4xl lg:text-5xl font-bold">

@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
-
-import Header from "@/app/(client)/components/shared-component/Header";
-import Footer from "@/app/(client)/components/shared-component/Footer";
-
+ 
 const roboto = Roboto({
   subsets: ["latin", "vietnamese"],
   weight: ["300", "400", "500", "700", "900"],
@@ -13,7 +10,7 @@ export const metadata: Metadata = {
   description: "",
 };
 
-export default function AdminLayout({
+export default function dashBoardLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
@@ -24,9 +21,9 @@ export default function AdminLayout({
         className={`${roboto.className}  transition-all duration-500 ease-in-out antialiased`}
       >
         {/* <ThemeProvider attribute="class" defaultTheme="light"> */}
-        <Header />
+       
         {children}
-        <Footer />
+       
         {/* </ThemeProvider> */}
       </body>
     </html>

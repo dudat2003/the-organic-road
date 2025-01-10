@@ -76,7 +76,6 @@ const RefillProductSection = (props: Props) => {
       rating: 5,
       image: best_seller_2,
     },
-    // ... thêm các sản phẩm khác
   ];
   return (
     <section className="p-[1%]  ">
@@ -110,7 +109,7 @@ const RefillProductSection = (props: Props) => {
                 align: "start",
                 loop: true,
               }}
-              className="w-full"
+              className="w-[90%] md:w-full mx-auto"
             >
               <CarouselContent className="-ml-4">
                 {products.map((product) => (

@@ -42,7 +42,7 @@ const DailyRoutineSection = (props: Props) => {
 
   return (
     <section className="  mx-auto px-4  py-16">
-      <div className="grid lg:grid-cols-3 gap-[5%] items-center ">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-[5%] items-center ">
         {/* Left Content */}
         <div className="space-y-6 col-span-2">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
@@ -57,7 +57,7 @@ const DailyRoutineSection = (props: Props) => {
               align: "start",
               loop: true,
             }}
-            className="w-[75%] lg:w-full mx-auto"
+            className="w-3/4 lg:w-full mx-auto"
           >
             <CarouselContent className=" ">
               {products.map((product) => (

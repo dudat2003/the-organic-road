@@ -18,7 +18,6 @@ const Card = ({ card }: { card: Props }) => {
   const iconRef = useRef<SVGSVGElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
   const descriptionRef = useRef<HTMLParagraphElement>(null);
-  // Sử dụng useGSAP để tạo animation
   useGSAP(
     () => {
       //  card

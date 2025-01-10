@@ -42,7 +42,7 @@ const NiceListSection = (props: Props) => {
 
   return (
     <section className="  mx-auto px-4  py-16">
-      <div className="grid lg:grid-cols-3 gap-[5%] items-center ">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-[5%] items-center ">
         {/* Left Image */}
         <div className="relative hidden    w-full h-full     lg:flex justify-end items-center overflow-hidden col-span-2 lg:col-span-1 ">
           <Image
@@ -53,7 +53,7 @@ const NiceListSection = (props: Props) => {
           />
         </div>
         {/* Right Content */}
-        <div className="space-y-6 col-span-2">
+        <div className="space-y-6 col-span-2  ">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
             The Nice List: Better Basics for Everyone
           </h1>
@@ -66,7 +66,7 @@ const NiceListSection = (props: Props) => {
               align: "start",
               loop: true,
             }}
-            className="w-[75%] lg:w-full mx-auto"
+            className="w-3/4 lg:w-full mx-auto "
           >
             <CarouselContent className=" ">
               {products.map((product) => (
@@ -83,11 +83,6 @@ const NiceListSection = (props: Props) => {
             <CarouselPrevious className=" lg:hidden border-2 border-[#9cee69]  hover:bg-[#9cee69]   " />
             <CarouselNext className="    lg:hidden border-2  border-[#9cee69]    hover:bg-[#9cee69] " />
           </Carousel>
-          {/* <div className="grid  grid-cols-3 gap-4  ">
-            {products.map((product) => (
-             
-          </div>
-            ))} */}
         </div>
       </div>
     </section>

@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 import React from "react";
 import best_seller_1 from "@/app/(client)/assets/home/best_seller_1.png";
 import best_seller_2 from "@/app/(client)/assets/home/best_seller_2.png";
@@ -7,9 +8,7 @@ import best_seller_5 from "@/app/(client)/assets/home/best_seller_5.png";
 import best_seller_6 from "@/app/(client)/assets/home/best_seller_6.png";
 import Image from "next/image";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { Button } from "@/components/ui/button";
-import { Star } from "lucide-react";
-import { Card, CardContent } from "@/components/ui/card";
+
 import {
   Carousel,
   CarouselContent,
@@ -149,10 +148,10 @@ const BestSellerSection = (props: Props) => {
         </div>
 
         {/* Bottom content */}
-        <div className="  py-16 px-8">
+        <div className="  py-16  ">
           <div className="container mx-auto">
             <div className="md:flex justify-between items-center mb-8">
-              <h2 className="text-[#9cee69] text-5xl font-bold">
+              <h2 className="text-[#9cee69] text-3xl md:text-5xl font-bold leading-loose">
                 Best Sellers
               </h2>
               <p className="text-gray-300 max-w-md">
@@ -166,13 +165,13 @@ const BestSellerSection = (props: Props) => {
                 align: "start",
                 loop: true,
               }}
-              className="w-full"
+              className="w-[90%] md:w-full mx-auto"
             >
-              <CarouselContent className="-ml-4">
+              <CarouselContent className="">
                 {products.map((product) => (
                   <CarouselItem
                     key={product.id}
-                    className="pl-4 md:basis-1/2 lg:basis-1/4"
+                    className="   md:w-full md:basis-1/2 lg:basis-1/4"
                   >
                     <CardProduct product={product} />
                   </CarouselItem>
